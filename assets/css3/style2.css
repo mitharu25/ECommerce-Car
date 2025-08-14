@@ -1,0 +1,56 @@
+.image-container {
+  position: relative;
+  width: 1280px; 
+  height: 760px; 
+  background-image: url("http://localhost/car/assets/image/thx.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.text-overlay {
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  padding: 10px;
+}
+
+.psukses {
+  color: #000;
+  text-align: center;
+  font-size: 30px;
+  font-family: Roboto;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+
+.layout {
+  display: flex;
+  width: 1008.347px;
+  height: 175px;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.btn2 {
+  display: inline-block;
+  padding: 6px 20px;
+  background-color: #2ea3cd;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 25px;
+}
+
+.btn2:hover {
+  background-color: #c8b0b0;
+}
+
+.btn2:active {
+  background-color: #3e8e41;
+}
